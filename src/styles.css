@@ -1,0 +1,34 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ticTacCon {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 50px 50px 50px;
+  width: 150px;
+  background-color: gray;
+}
+
+.ticTacCon > input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid black;
+}
+
+.interaction {
+  padding: 2px;
+  margin-top: 5px;
+}
+
+.interaction > button {
+  padding: 5px;
+  cursor: pointer;
+}
+
+.inputFont {
+  font-size: 30px;
+}
